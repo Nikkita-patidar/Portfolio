@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Nikita Patidar | Java Full Stack Developer · Python · AI/ML</title>
+    <meta
+      name="description"
+      content="Portfolio of Nikita Patidar, a Java Full Stack Developer (B.Tech CSE) working with Spring Boot, React and Python-based AI/ML, Generative AI and RAG applications."
+    />
+    <meta
+      name="keywords"
+      content="Nikita Patidar, Java Full Stack Developer, Software Developer, Spring Boot, React, Python, AI, Machine Learning, RAG, Portfolio"
+    />
+    <meta name="author" content="Nikita Patidar" />
+    <meta name="theme-color" content="#080c1d" />
+
+    <!-- Open Graph (link previews on LinkedIn, WhatsApp, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nikita Patidar | Java Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building Intelligent Solutions Through Code. Java Full Stack Development and AI/ML projects."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+    <!-- Font: Plus Jakarta Sans — modern, elegant and very readable -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before React loads to avoid a flash of the wrong theme -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+          document.documentElement.setAttribute('data-theme', saved || (prefersLight ? 'light' : 'dark'));
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>Please enable JavaScript to view this portfolio.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
