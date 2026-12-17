@@ -37,7 +37,7 @@ export const personal = {
 export const socials = {
   github: 'https://github.com/Nikita-p11',
   linkedin: 'https://www.linkedin.com/in/nikita-patidar-67254a285/',
-  email: 'your.email@example.com', // PLACEHOLDER — add your real email address
+  email: 'nikitapatidar148@gmail.com',
 };
 
 // ---------- 3. About section ----------
